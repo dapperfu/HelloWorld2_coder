@@ -1,0 +1,8 @@
+[submodule ".rules"]
+	path = .rules
+	url = https://github.com/dapperfu/agentic-rules.git
+	branch = vibe
+[submodule "HelloWorld2_coder_grt_rtw/.rules"]
+	path = HelloWorld2_coder_grt_rtw/.rules
+	url = https://github.com/dapperfu/agentic-rules.git
+	branch = vibe
